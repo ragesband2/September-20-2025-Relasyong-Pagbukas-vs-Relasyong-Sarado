@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relasyong Pagbubukas vs Relasyong Sarado</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #d32f2f;
+            margin-bottom: 30px;
+            font-size: 28px;
+        }
+
+        .intro-text {
+            background: #fff3e0;
+            padding: 20px;
+            border-left: 5px solid #ff9800;
+            margin-bottom: 30px;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            background: white;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f44336;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f9f9f9;
+        }
+
+        .clickable-row {
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .clickable-row:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .image-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 2s ease, transform 2s ease;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #ff0000; }
+            to { box-shadow: 0 0 20px #ffff00, 0 0 30px #ff0000; }
+        }
+
+        .color-change {
+            animation: colorShift 2s infinite;
+        }
+
+        @keyframes colorShift {
+            0% { filter: hue-rotate(0deg); }
+            50% { filter: hue-rotate(180deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .voice-button {
+            background: #4caf50;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.3s ease;
+        }
+
+        .voice-button:hover {
+            background: #45a049;
+        }
+
+        .expanded-content {
+            background: #e8f5e8;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 4px solid #4caf50;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Relasyong Pagbukas vs Relasyong Sarado</h1>
+        
+        <div class="intro-text">
+            <p><strong>Mga Dahilan kung Bakit Gusto Ko Na sa Open Relationship:</strong></p>
+            <p>1. Hindi na ako masisiyahan sa tradisyonal na monogamy dahil limitadong kalayaan.</p>
+            <p>2. Nagtataka ako kung bakit dapat may "utot" na mga panuntunan sa relasyon.</p>
+            <p>3. Mas gusto ko ang transparensya kaysa sa pagtatago ng tunay na damdamin.</p>
+            <p>4. Ayaw ko na sa mga "break up" na paulit-ulit na walang closure.</p>
+            <p>5. Mas importante sa akin ang pag-unawa kaysa sa pagmamarka ng teritoryo.</p>
+        </div>
+
+        <table id="relationshipTable">
+            <thead>
+                <tr>
+                    <th>Paksa</th>
+                    <th>Iksplikasyon</th>
+                    <th>Epekto</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="clickable-row" data-topic="monogamy">
+                    <td><strong>Monogamy Era</strong></td>
+                    <td>Konsepto kung saan isa lamang partner ang pinahihintulutan</td>
+                    <td><button class="voice-button">Dinigin</button></td>
+                </tr>
+                <tr class="clickable-row hidden" data-topic="monogamy-detail">
+                    <td colspan="3">
+                        <div class="expanded-content">
+                            <h3>Detalye tungkol sa Monogamy</h3>
+                            <p>Sa kasalukuyang mundo, maraming tao ay nahihirapan sa konsepto ng monogamy dahil sa limitadong kalayaan at kakulangan ng opsyon.</p>
+                            <div class="image-container">
+                                <img src="https://picsum.photos/seed/monogamy/400/200.jpg" alt="Monogamy Image">
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr class="clickable-row" data-topic="bigamy">
+                    <td><strong>Bigamy Era</strong></td>
+                    <td>Ilegal na praktis ng pagpapakasal sa dalawa o higit pang tao nang sabay-sabay</td>
+                    <td><button class="voice-button">Dinigin</button></td>
+                </tr>
+                <tr class="clickable-row hidden" data-topic="bigamy-detail">
+                    <td colspan="3">
+                        <div class="expanded-content">
+                            <h3>Detalye tungkol sa Bigamy</h3>
+                            <p>Bagaman ilegal sa karamihan ng bansa, ang konsepto ng bigamy ay nagbibigay-daan sa ideya ng polyamory na legal.</p>
+                            <div class="image-container">
+                                <img src="https://picsum.photos/seed/bigamy/400/200.jpg" alt="Bigamy Image">
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr class="clickable-row" data-topic="ex-era">
+                    <td><strong>Ex Era</strong></td>
+                    <td>Mga dating relasyon na hindi nakakuha ng closure at patuloy na nakakaapekto</td>
+                    <td><button class="voice-button">Dinigin</button></td>
+                </tr>
+                <tr class="clickable-row hidden" data-topic="ex-era-detail">
+                    <td colspan="3">
+                        <div class="expanded-content">
+                            <h3>Detalye tungkol sa Ex Era</h3>
+                            <p>Maraming problema ang nagmumula sa mga ex na hindi nakakuha ng tamang closure, na nagiging sanhi ng emosyonal na kahirapan.</p>
+                            <div class="image-container">
+                                <img src="https://picsum.photos/seed/ex-era/400/200.jpg" alt="Ex Era Image">
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr class="clickable-row" data-topic="open-relationship">
+                    <td><strong>Open Relationship</strong></td>
+                    <td>Tipe ng relasyon kung saan parehong partido ay pinahihintulutan na makipagrelasyon sa iba</td>
+                    <td><button class="voice-button">Dinigin</button></td>
+                </tr>
+                <tr class="clickable-row hidden" data-topic="open-relationship-detail">
+                    <td colspan="3">
+                        <div class="expanded-content">
+                            <h3>Detalye tungkol sa Open Relationship</h3>
+                            <p>Sa open relationship, ang transparency at komunikasyon ay mas mahalaga kaysa sa tradisyonal na monogamy.</p>
+                            <div class="image-container">
+                                <img src="https://picsum.photos/seed/open-relationship/400/200.jpg" alt="Open Relationship Image">
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+
+                <tr class="clickable-row" data-topic="closed-relationship">
+                    <td><strong>Closed Relationship</strong></td>
+                    <td>Tipe ng relasyon kung saan eksklusibo ang pag-iisa sa isa't isa</td>
+                    <td><button class="voice-button">Dinigin</button></td>
+                </tr>
+                <tr class="clickable-row hidden" data-topic="closed-relationship-detail">
+                    <td colspan="3">
+                        <div class="expanded-content">
+                            <h3>Detalye tungkol sa Closed Relationship</h3>
+                            <p>Sa closed relationship, ang pagtitiwala at komitment ay napakahalaga para mapanatili ang relasyon.</p>
+                            <div class="image-container">
+                                <img src="https://picsum.photos/seed/closed-relationship/400/200.jpg" alt="Closed Relationship Image">
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="footer">
+            <p>"Ang tunay na kalayaan sa relasyon ay hindi sa bilang ng partners, kundi sa kalayaan na maging totoo sa iyong sarili."</p>
+        </div>
+    </div>
+
+    <script>
+        // Voice synthesis functionality
+        const synth = window.speechSynthesis;
+
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'tl-PH'; // Tagalog language
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                
+                // Cancel any ongoing speech
+                synth.cancel();
+                
+                // Speak the text
+                synth.speak(utterance);
+            } else {
+                alert('Sorry, your browser does not support text-to-speech.');
+            }
+        }
+
+        // Add click event listeners to rows
+        document.querySelectorAll('.clickable-row').forEach(row => {
+            row.addEventListener('click', function() {
+                const topic = this.getAttribute('data-topic');
+                
+                // Toggle visibility of detail rows
+                if (topic.includes('-detail')) {
+                    return; // Don't process detail rows
+                }
+                
+                const detailRow = document.querySelector(`[data-topic="${topic}-detail"]`);
+                
+                if (detailRow.classList.contains('hidden')) {
+                    // Hide all other detail rows first
+                    document.querySelectorAll('[data-topic$="-detail"]').forEach(detail => {
+                        detail.classList.add('hidden');
+                    });
+                    
+                    // Show current detail row
+                    detailRow.classList.remove('hidden');
+                    
+                    // Apply effects to image
+                    setTimeout(() => {
+                        const image = detailRow.querySelector('img');
+                        if (image) {
+                            image.classList.add('color-change', 'glow-effect');
+                            
+                            // Remove effects after 2 seconds
+                            setTimeout(() => {
+                                image.classList.remove('color-change', 'glow-effect');
+                            }, 2000);
+                        }
+                    }, 100);
+                } else {
+                    detailRow.classList.add('hidden');
+                }
+            });
+        });
+
+        // Add click event to voice buttons
+        document.querySelectorAll('.voice-button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.stopPropagation(); // Prevent row click
+                
+                const row = this.closest('tr');
+                const topic = row.getAttribute('data-topic');
+                let textToSpeak = '';
+                
+                switch(topic) {
+                    case 'monogamy':
+                        textToSpeak = 'Monogamy Era: Konsepto kung saan isa lamang partner ang pinahihintulutan. Maraming tao ngayon ay nahihirapan dito dahil sa limitadong kalayaan.';
+                        break;
+                    case 'bigamy':
+                        textToSpeak = 'Bigamy Era: Ilegal na praktis ng pagpapakasal sa dalawa o higit pang tao nang sabay-sabay. Bagaman ilegal, nagbibigay-daan ito sa ideya ng polyamory.';
+                        break;
+                    case 'ex-era':
+                        textToSpeak = 'Ex Era: Mga dating relasyon na hindi nakakuha ng closure at patuloy na nakakaapekto. Maraming problema ang nagmumula dito.';
+                        break;
+                    case 'open-relationship':
+                        textToSpeak = 'Open Relationship: Tipe ng relasyon kung saan parehong partido ay pinahihintulutan na makipagrelasyon sa iba. Transparency at komunikasyon ang susi dito.';
+                        break;
+                    case 'closed-relationship':
+                        textToSpeak = 'Closed Relationship: Tipe ng relasyon kung saan eksklusibo ang pag-iisa sa isa\'t isa. Ang pagtitiwala at komitment ay napakahalaga dito.';
+                        break;
+                }
+                
+                speakText(textToSpeak);
+            });
+        });
+    </script>
+</body>
+</html>
